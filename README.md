@@ -37,4 +37,4 @@ In the graph output, `relaxed_earlier` counts accepted horizons strictly below t
 
 ## Provenance
 
-The verification code was prepared with OpenAI ChatGPT (Codex, GPT-6 family). The two scripts have the same executable content as the copies in Online Resource 1. The journal copies also carry the submission headers.
+The verification code was prepared with OpenAI ChatGPT (Codex, GPT-6 family).
