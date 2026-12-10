@@ -1,0 +1,5 @@
+Figure 2: grid endpoint 960 and dyadic cover 4 + 2 + 1 checked.
+Three-menu example: fractional load exact, best integral stretch 6/5.
+Exchange: 7025 feasible inputs, 1333 swaps, 365 inputs with increased load past the cutoff.
+Dyadic rounding: 150 rational trials, 1470 steps with protected rows.
+All assertions passed.

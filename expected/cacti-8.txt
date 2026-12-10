@@ -1,0 +1,12 @@
+Figures 1 and 3: schedules and block contributions checked.
+n  graphs  source_sets  singletons  relaxed_earlier  relaxed_longer  witnesses
+1 1 1 1 0 0 2
+2 1 3 2 0 0 6
+3 2 14 6 0 0 28
+4 4 60 16 1 1 120
+5 9 279 45 16 6 558
+6 23 1449 138 69 52 2898
+7 63 8001 441 433 407 16002
+8 188 47940 1504 2779 2620 95880
+total 291 57747 2153 3298 3086 115494
+All exact optima and all reconstructed schedules checked.
